@@ -16,9 +16,11 @@ Building AI agents that bring companies quality traffic from Google and AI answe
 
 | Repo | What it is |
 |------|-----------|
+| [doomdash](https://github.com/zmroth/doomdash) | PS1-style browser game about delivering food through a zombie-infested city, in three.js and TypeScript. [Play it now](https://zmroth.github.io/doomdash/) |
 | [invoke](https://github.com/zmroth/invoke-releases) | Voice-to-prompt for developers on Windows and macOS: hold a hotkey, talk, and local Whisper drops text at your cursor, with optional AI reformatting that reads your project. Try it at [getinvoke.dev](https://getinvoke.dev) |
 | [whisper-dictation](https://github.com/zmroth/whisper-dictation) | The open-source pipeline that came before Invoke: push-to-talk → Whisper on your GPU → an LLM turns rambling into a structured Claude Code prompt → clipboard |
 | [eq-content-engine](https://github.com/zmroth/eq-content-engine) | Headless, MUD-style EverQuest client in TypeScript (work in progress) that speaks the Titanium-era protocol to an EQEmu server, plus an LLM generator for NPCs and quest scripts |
+| [mud-llm-eq](https://github.com/zmroth/mud-llm-eq) | Text MUD set in EverQuest's Norrath, with an LLM Dungeon Master you can question mid-game |
 
 ---
 
